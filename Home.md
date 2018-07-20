@@ -1,0 +1,1 @@
+Script personnel donc l'objectif est l'installation basique d'Apache2 ou Nginx ainsi que de PHP7.2 , MariaDB et Adminer(phpmyadmin).
